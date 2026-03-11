@@ -17,5 +17,13 @@ void Player::printPlayerStatus()
 
 Player::Player(std::string nickname)  
 {
-    
+    job_name = "무직";
+    this->nickname = nickname;
+    level = 1;
+    HP = 100;
+    MP = 100;
+    power = 0;
+    defence = 0;
+    accuracy = 0;
+    speed = 0;
 }
